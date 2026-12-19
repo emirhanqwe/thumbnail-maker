@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thumb Studio • İlan kapağı oluşturucu</title>
+<link rel="stylesheet" href="style.css"><link id="favicon" rel="icon">
+
+<header>
+  <nav>
+    <button id="brand" title="Site logosunu değiştir" aria-label="Site logosunu değiştir">
+      <img id="logo" alt="">
+    </button>
+    <div id="brandName">Thumb Studio</div>
+    <div class="grow"></div>
+    <button id="reset">
+      <i data-i="reset"></i>
+      Sıfırla
+    </button>
+    <button id="theme" aria-label="Temayı değiştir">
+      <i data-i="moon"></i>
+    </button>
+  </nav>
+</header>
+
+<input type="file" hidden id="siteFile" accept="image/png,image/jpeg,image/webp">
+
+<dialog id="settings">
+  <h2>Site logosu</h2>
+  <p>Üst menüde ve tarayıcı sekmesinde görünür.</p>
+  <div class="row"><button id="pick">Logo yükle</button>
+    <button id="restore">Varsayılana dön</button>
+    <button id="close">Kapat</button>
+  </div>
+</dialog>
+
+<main>
+  <section>
+    <h2><i data-i="tune"></i>İlan bilgileri</h2>
+
+<div class="pair" id="colors"></div>
+
+<div id="fields">
+  <label for="one">Ürün adı</label><input id="one" maxlength="40" value="PREMIUM">
+  <label for="two">Paket</label><input id="two" maxlength="40" value="PAKET">
+  <label for="foot">Alt yazı</label><input id="foot" maxlength="65" value="HIZLI TESLİMAT">
+</div>
+
+<label for="seller">İsim / Mağaza adı</label>
+<input id="seller" value="qwertz" maxlength="32" placeholder="İsteğe bağlı">
+<label id="mark"><input type="checkbox" id="wm" checked>İsmi arka planda tekrarla</label>
+
+<div id="product"><label for="upload">Ürün logosu</label><div class="row">
+  <button id="upload">
+    <canvas width="64" height="64" id="sample"></canvas>Logo değiştir</button>
+    <button id="clearLogo" hidden>Kaldır</button>
+  </div>
+</div>
+<input type="file" hidden id="productFile" accept="image/png,image/jpeg,image/webp">
+<hr>
+<h2>
+  <i data-i="grid"></i>Şablonlar</h2>
+  <div id="templates"></div></section>
+<section class="preview">
+  <div class="row">
+    <h2><i data-i="eye"></i>Canlı önizleme</h2>
+    <div class="grow"></div>
+    <button id="expand" aria-label="Önizlemeyi büyüt veya küçült">
+      <i data-i="expand"></i>
+    </button>
+  </div>
+<div class="stage">
+  <canvas id="art" aria-label="İlan kapağı"></canvas>
+</div>
+<div class="actions">
+  <div class="sel">
+    <label for="size">Görsel boyutu</label>
+    <select id="size">
+      <option>1280 × 720</option>
+      <option>1920 × 1080</option>
+      <option>800 × 600</option>
+      <option>1080 × 1080</option>
+      <option>600 × 600</option>
+    </select>
+    <i data-i="down"></i>
+  </div>
+  <div class="sel">
+    <label for="format">Format</label>
+    <select id="format">
+      <option>PNG</option>
+      <option>JPG</option>
+    </select>
+    <i data-i="down"></i>
+  </div>
+  <button id="save">
+    <i data-i="save"></i>
+    Görseli indir
+  </button>
+</div>
+</section>
+</main>
+<script src="app.js"></script>
+</html>
